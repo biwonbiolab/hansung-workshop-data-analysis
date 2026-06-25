@@ -1,0 +1,45 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Foreign Student Dropout Dashboard</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; color: #1f2933; background: #f6f7f9; }
+    header { padding: 28px 36px; background: #153243; color: white; }
+    main { padding: 28px 36px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 28px; }
+    .card { background: white; border: 1px solid #d8dee4; border-radius: 8px; padding: 18px; }
+    .value { font-size: 34px; font-weight: 700; margin: 8px 0; color: #b23a48; }
+    table { width: 100%; border-collapse: collapse; background: white; border: 1px solid #d8dee4; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #e6e8eb; text-align: left; font-size: 14px; }
+    th { background: #eef2f5; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Foreign Student Dropout 3-Year Analysis</h1>
+    <p>Base-year alignment, country-program risk groups, and early intervention priorities</p>
+  </header>
+  <main>
+    <div class="cards">
+      <section class='card'><h2>2022</h2><p class='value'>4.4%</p><p>enrolled 364, dropouts 16</p></section>
+<section class='card'><h2>2023</h2><p class='value'>6.3%</p><p>enrolled 380, dropouts 24</p></section>
+<section class='card'><h2>2024</h2><p class='value'>3.3%</p><p>enrolled 400, dropouts 13</p></section>
+    </div>
+    <h2>Priority Groups</h2>
+    <table>
+      <thead><tr><th>Base year</th><th>Risk group</th><th>Enrolled</th><th>Dropouts</th><th>Rate</th><th>Intervention</th></tr></thead>
+      <tbody>
+        <tr><td>2022</td><td>베트남 / degree</td><td>111</td><td>8</td><td>7.2%</td><td>Advisor review, first-term grade monitoring, mentoring, language support</td></tr>
+<tr><td>2022</td><td>몽골 / degree</td><td>30</td><td>5</td><td>16.7%</td><td>Advisor review, first-term grade monitoring, mentoring, language support</td></tr>
+<tr><td>2023</td><td>베트남 / degree</td><td>119</td><td>9</td><td>7.6%</td><td>Advisor review, first-term grade monitoring, mentoring, language support</td></tr>
+<tr><td>2023</td><td>베트남 / language_training</td><td>54</td><td>6</td><td>11.1%</td><td>Attendance alert, living support check-in, visa/residence support</td></tr>
+<tr><td>2023</td><td>미얀마 / language_training</td><td>29</td><td>2</td><td>6.9%</td><td>Attendance alert, living support check-in, visa/residence support</td></tr>
+<tr><td>2023</td><td>몽골 / degree</td><td>21</td><td>2</td><td>9.5%</td><td>Advisor review, first-term grade monitoring, mentoring, language support</td></tr>
+<tr><td>2024</td><td>중국 / degree</td><td>70</td><td>5</td><td>7.1%</td><td>Advisor review, first-term grade monitoring, mentoring, language support</td></tr>
+<tr><td>2024</td><td>베트남 / degree</td><td>116</td><td>3</td><td>2.6%</td><td>Advisor review, first-term grade monitoring, mentoring, language support</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

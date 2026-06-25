@@ -1,0 +1,7 @@
+﻿"rule_id","threshold","action","signal"
+"EW01","GPA bottom quartile or academic probation","academic advising and tutoring","first-term academic weakness"
+"EW02","attendance below 80% at week 4 or 8","immediate advisor interview","attendance decline"
+"EW03","high-risk group and zero counseling by week 8","schedule country/program advisor session","no counseling contact"
+"EW04","new arrival or non-degree student without dormitory placement","living support check-in","housing risk"
+"EW05","tuition/registration delay or visa renewal issue","administrative and residence support","registration or visa delay"
+"EW99","two or more EW01-EW05 signals","add to 4/8/12 week intervention list","intensive management"
